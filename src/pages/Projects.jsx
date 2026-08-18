@@ -23,9 +23,10 @@ export default function Projects() {
       img: '/images/smart_healthcare_mockup.png', 
       url: 'https://github.com/Mayilsamyv12',
       features: [
-        'Troubleshot application, REST API, database, and deployment issues in a multi-user healthcare platform using React, Django REST Framework, MySQL, Docker, and Docker Compose.',
-        'Managed role-based user access and supported authentication workflows for patients, doctors, and lab administrators.',
-        'Performed database operations, API integration, and application configuration to maintain reliable system functionality.'
+        'Architected a decoupled system — a React SPA frontend consuming a Django REST API — with role-based access for patients, doctors, and lab admins.',
+        'Integrated Razorpay for online medicine and lab-test payments.',
+        'Implemented location-based search to surface nearby hospitals and labs.',
+        'Containerized the stack with Docker and docker-compose for streamlined deployment.'
       ]
     },
     { 
@@ -39,9 +40,9 @@ export default function Projects() {
       img: '/images/ecommerce_mockup.png', 
       url: 'https://github.com/Mayilsamyv12',
       features: [
-        'Troubleshot Django application, user authentication, database, and order-processing issues in a server-rendered e-commerce platform.',
-        'Managed MySQL relational database operations for products, categories, customers, orders, reviews, and ratings.',
-        'Configured application components and performed technical troubleshooting to support reliable system functionality and user access.'
+        'Built a server-rendered e-commerce application with product catalog, cart, checkout, and order-status tracking (Placed \u2192 Shipped \u2192 Delivered).',
+        'Implemented user authentication, profile management, and a review/ratings system.',
+        'Designed the relational schema for products, categories, and orders.'
       ]
     },
     { 

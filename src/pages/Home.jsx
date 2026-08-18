@@ -68,10 +68,10 @@ export default function Home() {
                 Hi, I'm <span className="text-accent">Mayilsamy</span>
               </h1>
               <p className="reveal reveal-blur d2 text-lg md:text-xl text-zinc-500 dark:text-zinc-400 font-light leading-relaxed max-w-md mb-4">
-                Possesses foundational knowledge of Windows, Linux, Active Directory, networking, AWS, Splunk, CrowdStrike, and Tenable. Looking for an entry-level Technical Support / IT Support role.
+                Full Stack Developer fresher with hands-on experience across Python, Django, React, and MySQL, focusing on scalable REST architectures and containerized deployment.
               </p>
               <p className="reveal reveal-blur d2 text-sm text-zinc-600 dark:text-zinc-400 font-medium leading-relaxed max-w-md mb-10">
-                Advanced Full Stack Development Trainee, E&ICT Academy IIT Guwahati (MeitY, Govt. of India)
+                Advanced Full Stack Development Trainee, E&ICT Academy IIT Guwahati | NASSCOM FutureSkills Prime Gold-certified
               </p>
               <div className="reveal reveal-scale d3 flex flex-wrap gap-4">
                 <a 
@@ -81,7 +81,20 @@ export default function Home() {
                   View Projects
                 </a>
                 <a 
-                  href="https://drive.google.com/file/d/19duFeb7PF20SRqcomCyo-e1pD0Ngfzw3/view?usp=drive_link"
+                  href="/Mayilsamy_Resume.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 border border-zinc-300 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 font-medium px-7 py-3.5 rounded-full hover:bg-zinc-50 dark:hover:bg-zinc-900 transition-colors text-sm"
+                >
+                  View Resume
+                  <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                  </svg>
+                </a>
+                <a 
+                  href="/Mayilsamy_Resume.pdf"
+                  download="Mayilsamy_Resume.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 border border-zinc-300 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 font-medium px-7 py-3.5 rounded-full hover:bg-zinc-50 dark:hover:bg-zinc-900 transition-colors text-sm"
@@ -98,7 +111,7 @@ export default function Home() {
               <div className="reveal reveal-scale d4 flex gap-8 mt-14 pt-8 border-t border-zinc-100 dark:border-zinc-900">
                 <div><p className="font-display font-bold text-3xl text-zinc-900 dark:text-white">3+</p><p className="text-xs text-zinc-500 dark:text-zinc-400 mt-1">Key Projects</p></div>
                 <div><p className="font-display font-bold text-3xl text-zinc-900 dark:text-white">B.E</p><p className="text-xs text-zinc-500 dark:text-zinc-400 mt-1">Computer Science</p></div>
-                <div><p className="font-display font-bold text-3xl text-zinc-900 dark:text-white">IT</p><p className="text-xs text-zinc-500 dark:text-zinc-400 mt-1">Technical Support</p></div>
+                <div><p className="font-display font-bold text-3xl text-zinc-900 dark:text-white">Full Stack</p><p className="text-xs text-zinc-500 dark:text-zinc-400 mt-1">Developer</p></div>
               </div>
             </div>
 
@@ -122,7 +135,7 @@ export default function Home() {
             <p className="reveal reveal-blur text-xs font-medium text-accent tracking-widest uppercase mb-3">About me</p>
             <h2 className="reveal reveal-left d1 font-display font-bold text-4xl md:text-5xl text-zinc-900 dark:text-white leading-tight mb-6">A bit about who I am</h2>
             <p className="reveal reveal-right d2 text-zinc-500 dark:text-zinc-400 leading-relaxed max-w-2xl mx-auto">
-              Hi, I'm Mayilsamy — an aspiring IT Support professional with a strong foundation in computer science and practical experience in system administration, networking, and software troubleshooting. I honed my problem-solving skills through a 6-month Advanced Full Stack Development training program (E&ICT Academy, IIT Guwahati – MeitY, Govt. of India) and a job simulation at Walmart Global Tech, focusing on analytical troubleshooting, infrastructure configuration, and ensuring reliable application uptime.
+              Hi, I'm Mayilsamy — a Full Stack Developer fresher with hands-on experience across Python, Django, Django REST Framework, React, and MySQL. I honed my skills through a 6-month Advanced Full Stack Development training program (E&ICT Academy, IIT Guwahati – MeitY, Govt. of India) and independent projects covering decoupled REST architectures, third-party payment integration, and containerized deployment. NASSCOM FutureSkills Prime Gold-certified (89%). Comfortable with DSA, OOP, Git, and Agile workflows.
             </p>
           </div>
 
@@ -130,13 +143,13 @@ export default function Home() {
             <div className="reveal reveal-scale d3 p-6 bg-white dark:bg-zinc-900 rounded-3xl border border-zinc-150 dark:border-zinc-800 hover:border-accent transition-colors flex flex-col justify-between">
               <div>
                 <h4 className="font-display font-bold text-sm text-zinc-850 dark:text-zinc-200 mb-2">Career Objective</h4>
-                <p className="text-xs text-zinc-500 dark:text-zinc-400 leading-relaxed">Looking for an entry-level Technical Support / IT Support role to leverage my foundational knowledge of Windows, Linux, Active Directory, networking, and cybersecurity tools.</p>
+                <p className="text-xs text-zinc-500 dark:text-zinc-400 leading-relaxed">Looking for an entry-level Full Stack Developer or Software Engineer role to leverage my web development skills in building scalable architectures and intuitive user interfaces.</p>
               </div>
             </div>
             <div className="reveal reveal-scale d3 p-6 bg-white dark:bg-zinc-900 rounded-3xl border border-zinc-150 dark:border-zinc-800 hover:border-accent transition-colors flex flex-col justify-between">
               <div>
                 <h4 className="font-display font-bold text-sm text-zinc-850 dark:text-zinc-200 mb-2">Technical Interests</h4>
-                <p className="text-xs text-zinc-500 dark:text-zinc-400 leading-relaxed">Passionate about IT infrastructure management, network security (AWS, Splunk, CrowdStrike), user administration, and rapid troubleshooting of technical issues.</p>
+                <p className="text-xs text-zinc-500 dark:text-zinc-400 leading-relaxed">Passionate about full-stack web development, decoupled REST architectures, API integration, and leveraging Docker for streamlined deployment workflows.</p>
               </div>
             </div>
           </div>
@@ -145,13 +158,13 @@ export default function Home() {
             <h4 className="font-display font-bold text-sm text-zinc-800 dark:text-zinc-200 mb-4">Professional Strengths</h4>
             <ul className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs text-zinc-500 dark:text-zinc-400">
               <li className="flex items-center gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-accent"></span> Analytical Troubleshooting
+                <span className="w-1.5 h-1.5 rounded-full bg-accent"></span> Problem-Solving &amp; Debugging
               </li>
               <li className="flex items-center gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-accent"></span> System Configuration
+                <span className="w-1.5 h-1.5 rounded-full bg-accent"></span> Team Collaboration &amp; Ownership
               </li>
               <li className="flex items-center gap-2">
-                <span className="w-1.5 h-1.5 rounded-full bg-accent"></span> Technical Documentation
+                <span className="w-1.5 h-1.5 rounded-full bg-accent"></span> Time Management &amp; Adaptability
               </li>
               <li className="flex items-center gap-2">
                 <span className="w-1.5 h-1.5 rounded-full bg-accent"></span> Multilingual (English, Tamil)
@@ -171,58 +184,61 @@ export default function Home() {
           <div className="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
             <div className="reveal reveal-scale d1 bg-zinc-50 dark:bg-zinc-900 p-6 rounded-2xl border border-zinc-100 dark:border-zinc-800 hover:border-accent transition-colors">
               <h3 className="font-display font-bold text-base text-zinc-900 dark:text-white mb-4 flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-accent"></span> OS &amp; Cloud
+                <span className="w-2 h-2 rounded-full bg-accent"></span> Frontend
               </h3>
               <div className="flex flex-wrap gap-2 stag-animate">
-                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Windows 10/11</span>
-                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Windows Server</span>
-                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Linux</span>
-                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">AWS Fundamentals</span>
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">HTML5</span>
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">CSS3</span>
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">JavaScript</span>
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">React</span>
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Bootstrap</span>
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Vite</span>
               </div>
             </div>
             <div className="reveal reveal-scale d2 bg-zinc-50 dark:bg-zinc-900 p-6 rounded-2xl border border-zinc-100 dark:border-zinc-800 hover:border-accent transition-colors">
               <h3 className="font-display font-bold text-base text-zinc-900 dark:text-white mb-4 flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-accent"></span> Active Directory
+                <span className="w-2 h-2 rounded-full bg-accent"></span> Backend &amp; DB
               </h3>
               <div className="flex flex-wrap gap-2 stag-animate">
-                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">User Management</span>
-                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Password Reset</span>
-                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Account Unlock</span>
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Python</span>
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Django</span>
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Django REST</span>
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Flask</span>
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">MySQL</span>
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">SQLite</span>
               </div>
             </div>
             <div className="reveal reveal-scale d3 bg-zinc-50 dark:bg-zinc-900 p-6 rounded-2xl border border-zinc-100 dark:border-zinc-800 hover:border-accent transition-colors">
               <h3 className="font-display font-bold text-base text-zinc-900 dark:text-white mb-4 flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-accent"></span> Net &amp; Security
+                <span className="w-2 h-2 rounded-full bg-accent"></span> Tools &amp; DevOps
               </h3>
               <div className="flex flex-wrap gap-2 stag-animate">
-                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">TCP/IP &amp; DNS</span>
-                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">DHCP &amp; VPN</span>
-                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Splunk</span>
-                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">CrowdStrike</span>
-                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Tenable</span>
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Git &amp; GitHub</span>
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Docker</span>
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Docker Compose</span>
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">VS Code</span>
               </div>
             </div>
             <div className="reveal reveal-scale d4 bg-zinc-50 dark:bg-zinc-900 p-6 rounded-2xl border border-zinc-100 dark:border-zinc-800 hover:border-accent transition-colors">
               <h3 className="font-display font-bold text-base text-zinc-900 dark:text-white mb-4 flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-accent"></span> Dev &amp; DB
+                <span className="w-2 h-2 rounded-full bg-accent"></span> Core Concepts
               </h3>
               <div className="flex flex-wrap gap-2 stag-animate">
-                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Python</span>
-                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">HTML / CSS</span>
-                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">JavaScript</span>
-                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">PHP</span>
-                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">MySQL</span>
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">SDLC &amp; OOP</span>
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">RESTful APIs</span>
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">JWT Auth</span>
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Agile</span>
               </div>
             </div>
             <div className="reveal reveal-scale d5 bg-zinc-50 dark:bg-zinc-900 p-6 rounded-2xl border border-zinc-100 dark:border-zinc-800 hover:border-accent transition-colors col-span-1 sm:col-span-2 md:col-span-3 lg:col-span-1">
               <h3 className="font-display font-bold text-base text-zinc-900 dark:text-white mb-4 flex items-center gap-2">
-                <span className="w-2 h-2 rounded-full bg-accent"></span> Core Skills
+                <span className="w-2 h-2 rounded-full bg-accent"></span> Professional Skills
               </h3>
               <div className="flex flex-wrap gap-2 stag-animate">
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Problem-Solving</span>
                 <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Communication</span>
                 <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Teamwork</span>
-                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Documentation</span>
-                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Troubleshooting</span>
+                <span className="text-xs bg-white dark:bg-zinc-800 border border-zinc-200 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 px-3 py-1 rounded-full">Ownership</span>
               </div>
             </div>
           </div>
@@ -263,9 +279,10 @@ export default function Home() {
                   </p>
                   <div className="pt-2 border-t border-zinc-100 dark:border-zinc-800">
                     <ul className="text-[11px] text-zinc-500 dark:text-zinc-400 space-y-1 pl-4 list-disc">
-                      <li>Troubleshot application, REST API, database, and deployment issues in a multi-user healthcare platform using React, Django REST Framework, MySQL, Docker, and Docker Compose.</li>
-                      <li>Managed role-based user access and supported authentication workflows for patients, doctors, and lab administrators.</li>
-                      <li>Performed database operations, API integration, and application configuration to maintain reliable system functionality.</li>
+                      <li>Architected a decoupled system — a React SPA frontend consuming a Django REST API — with role-based access for patients, doctors, and lab admins.</li>
+                      <li>Integrated Razorpay for online medicine and lab-test payments.</li>
+                      <li>Implemented location-based search to surface nearby hospitals and labs.</li>
+                      <li>Containerized the stack with Docker and docker-compose for streamlined deployment.</li>
                     </ul>
                   </div>
                 </div>
@@ -296,9 +313,9 @@ export default function Home() {
                   </p>
                   <div className="pt-2 border-t border-zinc-100 dark:border-zinc-800">
                     <ul className="text-[11px] text-zinc-500 dark:text-zinc-400 space-y-1 pl-4 list-disc">
-                      <li>Troubleshot Django application, user authentication, database, and order-processing issues in a server-rendered e-commerce platform.</li>
-                      <li>Managed MySQL relational database operations for products, categories, customers, orders, reviews, and ratings.</li>
-                      <li>Configured application components and performed technical troubleshooting to support reliable system functionality and user access.</li>
+                      <li>Built a server-rendered e-commerce application with product catalog, cart, checkout, and order-status tracking (Placed &rarr; Shipped &rarr; Delivered).</li>
+                      <li>Implemented user authentication, profile management, and a review/ratings system.</li>
+                      <li>Designed the relational schema for products, categories, and orders.</li>
                     </ul>
                   </div>
                 </div>
@@ -360,6 +377,25 @@ export default function Home() {
               <span className="absolute -left-2 top-1.5 w-4 h-4 rounded-full bg-accent border-4 border-white dark:border-zinc-950"></span>
               <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-3">
                 <div>
+                  <h3 className="font-display font-bold text-xl text-zinc-900 dark:text-white">Advanced Full Stack Development Training</h3>
+                  <p className="text-sm text-zinc-400 font-medium">E&amp;ICT Academy, IIT Guwahati (MeitY, Govt. of India) | Oct 2025 – May 2026</p>
+                </div>
+                <span className="text-xs bg-zinc-100 dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 text-zinc-600 dark:text-zinc-400 px-3 py-1 rounded-full self-start sm:self-center font-bold">
+                  Training
+                </span>
+              </div>
+              <p className="text-sm text-zinc-500 dark:text-zinc-400 mb-2">Delivery Partner: Besant Technologies, Chennai | Assessed: NASSCOM FutureSkills Prime — Gold, 89%</p>
+              <ul className="text-sm text-zinc-500 dark:text-zinc-400 space-y-2.5 list-disc pl-5">
+                <li><strong>Capstone Project: Smart Complaint &amp; Service Ticket System:</strong> Built a Flask application for complaint submission, tracking, and status updates with separate admin and manager logins.</li>
+                <li>Added automated email notifications on status change and Excel export for reporting using pandas.</li>
+                <li>Designed the MySQL schema for complaints, users, and status history.</li>
+              </ul>
+            </div>
+            
+            <div className="reveal d2 relative pl-8 border-l border-zinc-200 dark:border-zinc-800 pb-2">
+              <span className="absolute -left-2 top-1.5 w-4 h-4 rounded-full bg-zinc-300 dark:bg-zinc-700 border-4 border-white dark:border-zinc-950"></span>
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-3">
+                <div>
                   <h3 className="font-display font-bold text-xl text-zinc-900 dark:text-white">Advanced Software Engineering Job Simulation</h3>
                   <p className="text-sm text-zinc-400 font-medium">Walmart Global Tech (Forage) | Jul 2026</p>
                 </div>
@@ -368,9 +404,9 @@ export default function Home() {
                 </span>
               </div>
               <ul className="text-sm text-zinc-500 dark:text-zinc-400 space-y-2.5 list-disc pl-5">
-                <li>Used Python to parse CSV datasets, troubleshoot data-processing issues, and populate SQLite databases.</li>
-                <li>Designed ERDs and UML class diagrams to understand system architecture, database relationships, and technical workflows.</li>
-                <li>Applied structured problem-solving and troubleshooting techniques to analyze software engineering and data-related technical scenarios.</li>
+                <li>Designed ERDs and UML class diagrams (Strategy design pattern) for a relational database schema.</li>
+                <li>Built Python scripts to parse CSV datasets and populate SQLite databases.</li>
+                <li>Completed applied modules in advanced data structures and software architecture.</li>
               </ul>
             </div>
           </div>
@@ -475,7 +511,7 @@ export default function Home() {
             </div>
             <div className="flex gap-3 items-center ml-auto mr-auto sm:mr-0 self-center">
               <a 
-                href="https://drive.google.com/file/d/19duFeb7PF20SRqcomCyo-e1pD0Ngfzw3/view?usp=drive_link"
+                href="/Mayilsamy_Resume.pdf"
                 target="_blank" 
                 rel="noopener noreferrer" 
                 className="inline-flex items-center gap-2 border border-zinc-300 dark:border-zinc-700 text-zinc-700 dark:text-zinc-300 font-medium px-5 py-2.5 rounded-full hover:bg-zinc-200 dark:hover:bg-zinc-900 transition-colors text-xs"
@@ -483,12 +519,11 @@ export default function Home() {
                 View Resume
               </a>
               <a 
-                href="https://drive.google.com/file/d/19duFeb7PF20SRqcomCyo-e1pD0Ngfzw3/view?usp=drive_link"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="/Mayilsamy_Resume.pdf"
+                download="Mayilsamy_Resume.pdf"
                 className="shimmer inline-flex items-center gap-2 bg-accent text-white font-medium px-5 py-2.5 rounded-full hover:bg-accent-light transition-colors text-xs shadow-lg shadow-accent/10"
               >
-                Download Resume (PDF)
+                Download Resume
               </a>
             </div>
           </div>
