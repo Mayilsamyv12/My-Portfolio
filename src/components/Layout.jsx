@@ -234,7 +234,7 @@ export default function Layout({ children, dark, setDark }) {
               © {new Date().getFullYear()} Mayilsamy V. All rights reserved.
             </p>
             <p className="text-[10px] text-zinc-500">
-              Portfolio Version: v1.0.0
+              Portfolio Version: v1.1.0
             </p>
           </div>
           
